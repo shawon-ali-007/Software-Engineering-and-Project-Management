@@ -1,0 +1,21 @@
+$kind: http-request
+name: http://localhost:8080/api/students/101
+description: ""
+url: http://localhost:8080/api/students/101
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \    \"id\": 101,\r
+
+    \    \"name\": \"MD Shawon Ali\",\r
+
+    \    \"email\": \"shawon@gmail.com\",\r
+
+    \    \"department\": \"ICT\",\r
+
+    \    \"semester\": \"5th\"\r
+
+    }"
+order: 1000
